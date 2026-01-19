@@ -13,7 +13,7 @@ jobs:
       contents: write
     steps:
       - run: |
-          title="${{ github.event.pull_request.title }}"
+          title="${{ github.event.issue.title }}"
           echo A comment on PR $title
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
