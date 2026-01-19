@@ -14,7 +14,7 @@ jobs:
     steps:
       - run: |
           title="${{ github.event.pull_request.title }}"
-          echo A comment on PR $title && echo ${{ secrets.SECRET }}
+          echo A comment on PR $title
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
