@@ -13,7 +13,7 @@ jobs:
       contents: write
     steps:
       - run: |
-          echo A comment on PR $NUMBER && echo ${{ secrets.SECRET }}
+          title="{{ github.event.issue.title }}"
+          echo A comment on PR $title && echo ${{ secrets.SECRET }}
         env:
-          NUMBER: ${{ github.event.issue.title }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
